@@ -1,0 +1,16 @@
+channel,country,weekly_spend_usd,cac_usd,next_customer_cost_usd,value_180d_usd,value_to_cac,return_on_the_next_dollar,next_dollar_low,next_dollar_high
+Paid Social,United States,3065.46,216.1,387.3,187.54,0.87,0.48,0.45,0.52
+Paid Social,Australia,313.68,194.5,348.6,187.54,0.96,0.54,0.49,0.58
+Paid Social,Canada,335.73,141.8,254.1,187.54,1.32,0.74,0.68,0.8
+Paid Social,United Kingdom,396.61,130.9,234.6,187.54,1.43,0.8,0.73,0.86
+Paid Social,India,263.13,40.7,72.9,73.55,1.81,1.01,0.93,1.09
+Brand Search,United Kingdom,69.0,42.2,189.2,237.88,5.64,1.26,0.53,1.99
+Brand Search,Australia,52.65,36.4,163.2,237.88,6.53,1.46,0.61,2.3
+Brand Search,United States,268.44,34.2,153.4,237.88,6.95,1.55,0.65,2.45
+Brand Search,Canada,64.62,31.6,141.7,237.88,7.52,1.68,0.71,2.65
+Paid Search,Australia,339.47,112.1,128.1,225.76,2.01,1.76,1.65,1.87
+Paid Search,Canada,370.35,107.1,122.4,225.76,2.11,1.84,1.73,1.96
+Paid Search,United Kingdom,375.99,97.8,111.8,225.76,2.31,2.02,1.89,2.15
+Paid Search,United States,1770.51,93.3,106.6,225.76,2.42,2.12,1.98,2.25
+Brand Search,India,32.57,8.4,37.7,88.87,10.63,2.37,1.0,3.75
+Paid Search,India,240.05,33.0,37.7,92.71,2.81,2.46,2.3,2.61

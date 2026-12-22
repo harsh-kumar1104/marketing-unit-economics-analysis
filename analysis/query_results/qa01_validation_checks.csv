@@ -1,0 +1,15 @@
+n,check_name,expected,actual,result
+1,Ad spend agrees with the platform invoices (USD),383375,383375,PASS
+2,Months where spend and invoice differ by more than $1,0,0,PASS
+3,"Campaigns with channel, country and theme",60,60,PASS
+4,Unique raw leads without tests = clean leads,78284,78284,PASS
+5,Leads without a channel,0,0,PASS
+6,Paid leads without a campaign,0,0,PASS
+7,Lead country = campaign country,0,0,PASS
+8,Unique raw orders = clean orders,15370,15370,PASS
+9,Customers with exactly one first order,6966,6966,PASS
+10,Orders before the lead was created,0,0,PASS
+11,Monthly table: customers,6966,6966,PASS
+12,Monthly table: all costs (USD),520422,520422,PASS
+13,Every attribution rule gives one credit per customer,27864,27864,PASS
+14,Revenue in the first 180 days above revenue to date,0,0,PASS

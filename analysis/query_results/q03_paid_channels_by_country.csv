@@ -1,0 +1,16 @@
+channel,country,cost_usd,leads,customers,cac_usd,value_180d_usd,value_to_cac
+Brand Search,United States,3528,608,103,34.3,237.9,6.94
+Brand Search,United Kingdom,907,156,25,36.3,237.9,6.56
+Brand Search,Canada,849,183,23,36.9,237.9,6.44
+Brand Search,Australia,692,113,17,40.7,237.9,5.84
+Brand Search,India,428,354,37,11.6,88.9,7.68
+Paid Search,United States,23270,2249,233,99.9,225.8,2.26
+Paid Search,United Kingdom,4942,467,48,102.9,225.8,2.19
+Paid Search,Canada,4868,527,41,118.7,225.8,1.90
+Paid Search,Australia,4462,414,40,111.5,225.8,2.02
+Paid Search,India,3155,1119,97,32.5,92.7,2.85
+Paid Social,United States,40289,4068,195,206.6,187.5,0.91
+Paid Social,United Kingdom,5213,791,39,133.7,187.5,1.40
+Paid Social,Canada,4412,771,37,119.3,187.5,1.57
+Paid Social,Australia,4123,585,20,206.1,187.5,0.91
+Paid Social,India,3458,2004,84,41.2,73.6,1.79

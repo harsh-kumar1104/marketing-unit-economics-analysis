@@ -1,0 +1,7 @@
+plan,case,change_in_customers_per_year,change_in_ad_spend_per_year_usd,change_after_ad_spend_per_year_usd
+Step 1,Best estimate,293,-6789,66897
+Step 2,Best estimate,551,-12019,125677
+Step 1,Every curve at the unfavourable end of its interval,228,-6789,53799
+Step 2,Every curve at the unfavourable end of its interval,422,-12019,100045
+Step 1,"Paid social close to linear, search 40% weaker",5,-6789,10148
+Step 2,"Paid social close to linear, search 40% weaker",-11,-12019,15204

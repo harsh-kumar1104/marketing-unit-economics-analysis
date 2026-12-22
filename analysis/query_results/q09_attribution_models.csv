@@ -1,0 +1,9 @@
+channel,lead_source,first_click,last_click,linear,position_based,last_vs_first_pct
+Paid Social,1333,1847,1226,1449,1493,-33.6
+Organic,1320,1673,1013,1264,1305,-39.5
+Paid Search,1804,1720,671,1143,1169,-61.0
+Brand Search,889,347,1705,1167,1097,391.4
+Direct,556,300,1345,912,867,348.3
+Referral,677,706,263,452,468,-62.7
+Email,0,0,474,263,249,
+Affiliate,200,186,82,128,131,-55.9

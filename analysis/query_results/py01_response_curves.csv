@@ -1,0 +1,4 @@
+channel,weeks,observations,exponent_simple,exponent,ci95_low,ci95_high,r_squared,average_return,return_on_the_next_dollar,next_dollar_low,next_dollar_high
+Brand Search,69,345,0.579,0.223,0.094,0.353,0.864,7.04,1.57,0.66,2.48
+Paid Search,69,345,1.114,0.875,0.82,0.93,0.953,2.35,2.06,1.93,2.19
+Paid Social,69,345,0.655,0.558,0.513,0.603,0.972,1.02,0.57,0.52,0.61

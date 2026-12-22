@@ -1,0 +1,10 @@
+channel_group,cost_q3_2025_usd,cost_q3_2026_usd,customers_q3_2025,customers_q3_2026,extra_cost_usd,extra_customers,cost_per_extra_customer_usd,average_cac_q3_2026_usd
+"Paid Social, US",8624,40289,87,195,31665,108,293.2,206.6
+Paid Search,30187,40695,319,459,10508,140,75.1,88.7
+"Paid Social, other countries",9372,17206,136,180,7834,44,178.0,95.6
+Organic,17340,20580,268,310,3240,42,77.1,66.4
+Brand Search,4609,6404,155,205,1795,50,35.9,31.2
+Referral,4680,5640,117,141,960,24,40.0,40.0
+Direct,0,0,119,116,0,-3,,0.0
+Affiliate,1559,1520,37,41,-39,4,,37.1
+All channels,76371,132334,1238,1647,55963,409,136.8,80.3

@@ -1,0 +1,5 @@
+weeks,us_customers_per_half,expected_loss_if_all_incremental,standard_error,z,smallest_share_detectable_pct
+4,133,29.7,16.3,1.82,108
+6,200,44.5,20.0,2.22,88
+8,267,59.3,23.1,2.57,76
+12,400,89.0,28.3,3.15,62

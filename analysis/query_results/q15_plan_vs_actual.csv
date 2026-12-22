@@ -1,0 +1,16 @@
+quarter,channel,planned_usd,actual_usd,over_plan_usd,over_plan_pct
+2025-Q3,Brand Search,4547,4609,62,1.4
+2025-Q4,Brand Search,4544,4676,132,2.9
+2026-Q1,Brand Search,5283,5450,167,3.2
+2026-Q2,Brand Search,5043,5322,279,5.5
+2026-Q3,Brand Search,5923,6404,481,8.1
+2025-Q3,Paid Search,27819,30187,2368,8.5
+2025-Q4,Paid Search,28445,28612,167,0.6
+2026-Q1,Paid Search,33787,33417,-370,-1.1
+2026-Q2,Paid Search,32828,32498,-330,-1.0
+2026-Q3,Paid Search,39185,40695,1510,3.9
+2025-Q3,Paid Social,16768,17996,1228,7.3
+2025-Q4,Paid Social,18445,20855,2410,13.1
+2026-Q1,Paid Social,23305,35792,12487,53.6
+2026-Q2,Paid Social,23755,47453,23698,99.8
+2026-Q3,Paid Social,29554,57495,27941,94.5

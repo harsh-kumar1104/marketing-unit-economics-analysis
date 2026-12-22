@@ -1,0 +1,63 @@
+kpi,sql,pandas,match
+2025-Q3: ad spend,52792.0,52792.322,True
+2025-Q3: leads,13022.0,13022.0,True
+2025-Q3: customers,1238.0,1238.0,True
+2025-Q3: cost per customer,61.7,61.689,True
+2025-Q3: 180-day value,207.5,207.487,True
+2025-Q4: ad spend,54144.0,54144.088,True
+2025-Q4: leads,12560.0,12560.0,True
+2025-Q4: customers,1196.0,1196.0,True
+2025-Q4: cost per customer,66.9,66.887,True
+2025-Q4: 180-day value,208.3,208.3,True
+2026-Q1: ad spend,74659.0,74659.111,True
+2026-Q1: leads,15729.0,15729.0,True
+2026-Q1: customers,1368.0,1368.0,True
+2026-Q1: cost per customer,73.3,73.337,True
+2026-Q1: 180-day value,209.7,209.654,True
+2026-Q2: ad spend,85273.0,85272.983,True
+2026-Q2: leads,14782.0,14782.0,True
+2026-Q2: customers,1330.0,1330.0,True
+2026-Q2: cost per customer,84.6,84.583,True
+2026-Q2: 180-day value,205.6,205.638,True
+2026-Q3: ad spend,104594.0,104594.403,True
+2026-Q3: leads,19487.0,19487.0,True
+2026-Q3: customers,1647.0,1647.0,True
+2026-Q3: cost per customer,80.3,80.349,True
+2026-Q3: 180-day value,205.8,205.811,True
+Paid Social: Q3 2026 leads,8219.0,8219.0,True
+Paid Social: Q3 2026 customers,375.0,375.0,True
+Paid Social: value,162.0,162.009,True
+Paid Search: Q3 2026 leads,4776.0,4776.0,True
+Paid Search: Q3 2026 customers,459.0,459.0,True
+Paid Search: value,197.6,197.645,True
+Organic: Q3 2026 leads,2668.0,2668.0,True
+Organic: Q3 2026 customers,310.0,310.0,True
+Organic: value,240.6,240.557,True
+Brand Search: Q3 2026 leads,1414.0,1414.0,True
+Brand Search: Q3 2026 customers,205.0,205.0,True
+Brand Search: value,211.0,210.987,True
+Referral: Q3 2026 leads,828.0,828.0,True
+Referral: Q3 2026 customers,141.0,141.0,True
+Referral: value,256.9,256.949,True
+Affiliate: Q3 2026 leads,585.0,585.0,True
+Affiliate: Q3 2026 customers,41.0,41.0,True
+Affiliate: value,193.3,193.287,True
+Direct: Q3 2026 leads,997.0,997.0,True
+Direct: Q3 2026 customers,116.0,116.0,True
+Direct: value,220.0,219.992,True
+Paid Social: first click,1847.0,1847.0,True
+Paid Social: last click,1226.0,1226.0,True
+Organic: first click,1673.0,1673.0,True
+Organic: last click,1013.0,1013.0,True
+Paid Search: first click,1720.0,1720.0,True
+Paid Search: last click,671.0,671.0,True
+Brand Search: first click,347.0,347.0,True
+Brand Search: last click,1705.0,1705.0,True
+Direct: first click,300.0,300.0,True
+Direct: last click,1345.0,1345.0,True
+Referral: first click,706.0,706.0,True
+Referral: last click,263.0,263.0,True
+Email: first click,0.0,0.0,True
+Email: last click,474.0,474.0,True
+Affiliate: first click,186.0,186.0,True
+Affiliate: last click,82.0,82.0,True

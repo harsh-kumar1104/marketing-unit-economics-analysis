@@ -1,0 +1,6 @@
+plan,weekly_ad_spend_usd,weekly_customers,weekly_contribution_usd,weekly_after_ad_spend_usd,change_in_customers_per_year,change_in_ad_spend_per_year_usd,change_after_ad_spend_per_year_usd
+Today,7958,81.1,15169,7211,0,0,0
+Step 1: move up to 25%,7828,86.7,16325,8497,293,-6789,66897
+Step 2: move up to 50%,7727,91.7,17355,9628,551,-12019,125677
+"Same budget as today, move up to 50%",7958,93.5,17571,9613,646,-7,124921
+"Only cut, up to 50%",5940,74.5,13930,7990,-344,-104943,40521

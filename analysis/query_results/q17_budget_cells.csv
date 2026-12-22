@@ -1,0 +1,16 @@
+channel,country,weekly_spend_usd,weekly_leads,leads_measured,lead_to_customer_pct,weekly_customers,value_180d_usd,cac_usd,value_to_cac
+Brand Search,United States,268.44,46.26,1835,16.95,7.840,237.88,34.2,6.95
+Brand Search,United Kingdom,69.00,11.87,472,13.77,1.635,237.88,42.2,5.64
+Brand Search,Canada,64.62,13.92,518,14.67,2.043,237.88,31.6,7.52
+Brand Search,Australia,52.65,8.60,369,16.80,1.445,237.88,36.4,6.53
+Brand Search,India,32.57,26.93,940,14.47,3.897,88.87,8.4,10.63
+Paid Search,United States,1770.51,171.12,5801,11.08,18.967,225.76,93.3,2.42
+Paid Search,United Kingdom,375.99,35.53,1497,10.82,3.845,225.76,97.8,2.31
+Paid Search,Canada,370.35,40.10,1415,8.62,3.457,225.76,107.1,2.11
+Paid Search,Australia,339.47,31.50,1134,9.61,3.028,225.76,112.1,2.01
+Paid Search,India,240.05,85.14,3077,8.55,7.277,92.71,33.0,2.81
+Paid Social,United States,3065.46,309.52,10450,4.58,14.188,187.54,216.1,0.87
+Paid Social,United Kingdom,396.61,60.18,2245,5.03,3.029,187.54,130.9,1.43
+Paid Social,Canada,335.73,58.66,2032,4.04,2.367,187.54,141.8,1.32
+Paid Social,Australia,313.68,44.51,1573,3.62,1.613,187.54,194.5,0.96
+Paid Social,India,263.13,152.48,5595,4.24,6.459,73.55,40.7,1.81

@@ -1,0 +1,11 @@
+n,table_name,defect,affected,treatment
+1,ad_spend,Exact duplicate rows,167,Keep one row
+2,ad_spend,Spend in INR in the India search account,3409,Convert to USD
+3,ad_spend,Dates as DD/MM/YYYY (Meta),10950,Parse as day first
+4,ad_spend,Days missing from the Meta export,4,Fill from the invoice
+5,campaigns,Names in lower case or with dashes,4,"Normalise, then split"
+6,leads,Exact duplicate rows,627,Keep one row
+7,leads,Internal test leads,120,Exclude
+8,leads,Campaign ID missing on a paid lead,689,Recover from the touch at the same second
+9,orders,Exact duplicate rows,92,Keep one row
+10,orders,Amount stored with a dollar sign,471,Convert to number
