@@ -1,0 +1,201 @@
+lead_id,created_at_utc,country,utm_source,campaign_id
+L000001,2025-06-01 00:02:07,India,fb,C057
+L000002,2025-06-01 00:07:22,United States,organic,
+L000003,2025-06-01 00:18:12,Canada,organic,
+L000004,2025-06-01 00:30:24,United States,referral,
+L000005,2025-06-01 00:35:54,United States,adwords,C003
+L000006,2025-06-01 00:43:15,United Kingdom,Organic,
+L000007,2025-06-01 00:44:08,Canada,facebook,C043
+L000008,2025-06-01 01:04:22,Australia,referral,
+L000009,2025-06-01 01:41:08,India,meta,C057
+L000010,2025-06-01 02:00:42,India,organic,
+L000011,2025-06-01 02:11:24,Australia,facebook,C052
+L000012,2025-06-01 02:35:19,United States,organic,
+L000013,2025-06-01 02:39:45,United Kingdom,google ,C012
+L000014,2025-06-01 03:07:14,United States,Organic,
+L000015,2025-06-01 03:16:28,United States,google,C003
+L000016,2025-06-01 03:35:38,Canada,facebook,C041
+L000017,2025-06-01 03:40:42,United Kingdom,google,C011
+L000018,2025-06-01 03:44:44,Canada,facebook,C041
+L000019,2025-06-01 03:56:59,Australia,organic,
+L000020,2025-06-01 04:25:48,Canada,google ,C029
+L000021,2025-06-01 04:28:07,United States,,
+L000022,2025-06-01 04:57:06,United States,(direct),
+L000023,2025-06-01 05:14:14,United States,google,C004
+L000024,2025-06-01 05:37:41,United States,facebook,C037
+L000025,2025-06-01 05:42:45,United States,google,C001
+L000026,2025-06-01 06:00:42,United States,facebook,C037
+L000027,2025-06-01 06:19:03,United Kingdom,facebook,C046
+L000028,2025-06-01 06:21:28,India,facebook,C059
+L000029,2025-06-01 06:38:56,United States,affiliate,
+L000030,2025-06-01 06:50:28,Canada,Google,C009
+L000031,2025-06-01 07:18:38,India,google,C025
+L000032,2025-06-01 07:24:33,United Kingdom,google,C013
+L000033,2025-06-01 07:53:22,United States,(direct),
+L000034,2025-06-01 08:56:12,United States,affiliate,
+L000035,2025-06-01 09:11:01,United States,Facebook,C037
+L000036,2025-06-01 09:34:33,Australia,organic,
+L000037,2025-06-01 10:45:09,Australia,google ,C016
+L000038,2025-06-01 10:48:21,United States,meta,C036
+L000039,2025-06-01 10:51:59,United Kingdom,google,C014
+L000040,2025-06-01 10:58:43,United States,facebook,
+L000041,2025-06-01 11:11:16,India,facebook,C059
+L000042,2025-06-01 11:21:32,United States,(direct),
+L000043,2025-06-01 11:25:29,United States,Organic,
+L000044,2025-06-01 11:34:17,United States,google,C001
+L000045,2025-06-01 11:49:56,Australia,google,C019
+L000046,2025-06-01 12:28:03,Australia,referral,
+L000047,2025-06-01 12:48:05,India,google,C022
+L000048,2025-06-01 12:59:23,United States,affiliate,
+L000049,2025-06-01 13:18:29,United States,google,C003
+L000050,2025-06-01 13:19:13,Canada,Google,C010
+L000051,2025-06-01 13:28:17,United States,referral,
+L000052,2025-06-01 13:28:51,Australia,organic,
+L000053,2025-06-01 13:30:14,USA,google,C026
+L000054,2025-06-01 13:32:08,India,facebook,C057
+L000055,2025-06-01 14:11:21,United States,refer_a_friend,
+L000056,2025-06-01 14:18:51,Australia,google,C033
+L000057,2025-06-01 14:23:37,United Kingdom,google,C014
+L000058,2025-06-01 14:26:31,United States,facebook,C037
+L000059,2025-06-01 14:32:33,United States,google ,C002
+L000060,2025-06-01 14:37:11,United States,google,C001
+L000061,2025-06-01 14:41:39,UK,facebook,C049
+L000062,2025-06-01 14:57:09,United States,direct,
+L000063,2025-06-01 15:18:25,India,instagram,C059
+L000064,2025-06-01 15:30:24,US,google ,C003
+L000065,2025-06-01 15:43:46,United States,direct,
+L000066,2025-06-01 16:05:51,India,adwords,C021
+L000067,2025-06-01 16:22:26,India,google,C034
+L000068,2025-06-01 16:33:06,United Kingdom,facebook,C049
+L000069,2025-06-01 17:05:30,India,ig,C057
+L000070,2025-06-01 17:17:41,Canada,organic,
+L000071,2025-06-01 17:50:30,India,facebook,C056
+L000072,2025-06-01 17:55:45,United States,google,C001
+L000073,2025-06-01 18:03:11,India,google,C022
+L000074,2025-06-01 18:45:00,United States,instagram,C037
+L000075,2025-06-01 18:46:35,Canada,google,C028
+L000076,2025-06-01 18:53:24,India,facebook,C059
+L000077,2025-06-01 19:14:30,Canada,facebook,C044
+L000078,2025-06-01 19:34:08,Canada,meta,C041
+L000079,2025-06-01 19:47:37,United States,Facebook,C039
+L000080,2025-06-01 19:56:01,United States,facebook,C036
+L000081,2025-06-01 20:22:20,United States,instagram,C036
+L000082,2025-06-01 20:32:26,United Kingdom,organic,
+L000083,2025-06-01 21:10:24,India,google,C021
+L000084,2025-06-01 21:12:52,India,google ,C021
+L000085,2025-06-01 21:37:30,United States,google,C001
+L000086,2025-06-01 21:46:13,United States,google,C004
+L000087,2025-06-01 21:58:17,Australia,fb,C052
+L000088,2025-06-01 22:10:48,India,adwords,C025
+L000089,2025-06-01 22:27:44,India,seo,
+L000090,2025-06-01 22:37:12,India,google,C025
+L000091,2025-06-01 22:57:41,Canada,google,C007
+L000092,2025-06-01 23:04:38,United States,organic,
+L000093,2025-06-02 00:02:44,United States,referral,
+L000094,2025-06-02 00:04:35,India,adwords,C034
+L000095,2025-06-02 00:18:00,Canada,organic,
+L000096,2025-06-02 00:35:03,United Kingdom,google,C013
+L000097,2025-06-02 01:17:07,United States,meta,C036
+L000098,2025-06-02 01:26:20,United Kingdom,facebook,C049
+L000099,2025-06-02 01:30:37,United Kingdom,google,C015
+L000100,2025-06-02 02:01:23,United Kingdom,organic,
+L000101,2025-06-02 02:13:34,United States,google,C026
+L000102,2025-06-02 02:15:12,India,,
+L000103,2025-06-02 02:28:44,India,Google,C021
+L000104,2025-06-02 02:29:19,India,google,C025
+L000105,2025-06-02 03:10:19,United States,organic,
+L000106,2025-06-02 03:38:46,USA,facebook,C039
+L000107,2025-06-02 03:39:26,India,google,C025
+L000108,2025-06-02 04:26:33,United Kingdom,organic,
+L000109,2025-06-02 04:47:51,Australia,google,C016
+L000110,2025-06-02 04:51:09,United States,google,C026
+L000111,2025-06-02 05:08:06,India,facebook,C056
+L000112,2025-06-02 05:12:10,United States,referral,
+L000113,2025-06-02 05:21:24,United States,Facebook,C036
+L000114,2025-06-02 05:40:44,India,facebook,C056
+L000115,2025-06-02 05:48:53,India,,
+L000116,2025-06-02 06:13:07,Australia,instagram,C051
+L000117,2025-06-02 06:35:32,India,google,C024
+L000118,2025-06-02 06:38:20,United States,Organic,
+L000119,2025-06-02 06:50:13,Canada,Google,C010
+L000120,2025-06-02 06:56:30,United States,affiliate,
+L000121,2025-06-02 07:47:13,India,facebook,C057
+L000122,2025-06-02 07:58:02,UK,google,C013
+L000123,2025-06-02 08:15:05,US,facebook,C039
+L000124,2025-06-02 08:20:13,United States,adwords,C026
+L000125,2025-06-02 08:20:59,United States,google,C002
+L000126,2025-06-02 08:27:46,Australia,organic,
+L000127,2025-06-02 08:38:17,United States,facebook,C037
+L000128,2025-06-02 08:59:23,United Kingdom,direct,
+L000129,2025-06-02 09:00:34,India,google,C034
+L000130,2025-06-02 09:07:23,United States,facebook,C037
+L000131,2025-06-02 09:33:13,Canada,google,C028
+L000132,2025-06-02 09:50:11,India,facebook,C057
+L000133,2025-06-02 10:20:26,United Kingdom,google,C031
+L000134,2025-06-02 10:40:39,India,google,C034
+L000135,2025-06-02 10:42:47,Canada,referral,
+L000136,2025-06-02 11:26:38,United States,google,C003
+L000137,2025-06-02 11:32:38,United States,google,C026
+L000138,2025-06-02 11:35:19,United States,referral,
+L000139,2025-06-02 11:59:52,United States,google,C005
+L000140,2025-06-02 12:19:16,United States,facebook,C037
+L000141,2025-06-02 12:51:37,United States,partner,
+L000142,2025-06-02 12:53:11,United States,google,C026
+L000143,2025-06-02 13:33:05,United States,google ,C026
+L000144,2025-06-02 13:40:17,India,facebook,C057
+L000145,2025-06-02 14:30:27,Canada,google,C006
+L000146,2025-06-02 14:33:19,India,organic,
+L000147,2025-06-02 14:44:31,United States,google,C001
+L000148,2025-06-02 15:18:54,United States,direct,
+L000149,2025-06-02 15:28:53,Australia,google,C032
+L000150,2025-06-02 15:29:34,United States,Facebook,C038
+L000151,2025-06-02 15:40:11,India,google,C023
+L000152,2025-06-02 15:51:30,United States,instagram,C038
+L000153,2025-06-02 16:27:11,USA,referral,
+L000154,2025-06-02 16:39:37,United Kingdom,google,C030
+L000155,2025-06-02 16:40:24,Canada,organic,
+L000156,2025-06-02 17:29:30,United Kingdom,direct,
+L000157,2025-06-02 17:45:50,United States,organic,
+L000158,2025-06-02 17:56:59,United States,google,C026
+L000159,2025-06-02 18:41:18,United States,facebook,C037
+L000160,2025-06-02 18:42:06,UK,seo,
+L000161,2025-06-02 19:04:37,United States,Google,C002
+L000162,2025-06-02 19:13:13,United States,Organic,
+L000163,2025-06-02 19:25:35,India,facebook,C056
+L000164,2025-06-02 19:30:02,United Kingdom,google,C030
+L000165,2025-06-02 19:43:22,United States,google,C003
+L000166,2025-06-02 19:47:45,United States,,
+L000167,2025-06-02 19:53:33,India,facebook,C056
+L000168,2025-06-02 20:06:59,Australia,facebook,C052
+L000169,2025-06-02 20:07:49,United States,facebook,C037
+L000170,2025-06-02 20:28:34,United States,facebook,C037
+L000171,2025-06-02 20:37:41,United States,facebook,C037
+L000172,2025-06-02 21:00:09,United States,Google,C002
+L000173,2025-06-02 21:06:02,India,fb,C056
+L000174,2025-06-02 21:09:56,United States,facebook,C037
+L000175,2025-06-02 21:13:42,United Kingdom,facebook,C046
+L000176,2025-06-02 21:17:18,Canada,Organic,
+L000177,2025-06-02 21:44:01,India,google,C034
+L000178,2025-06-02 22:00:02,India,facebook,C059
+L000179,2025-06-02 22:13:20,Canada,organic,
+L000180,2025-06-02 22:32:05,United Kingdom,google,C015
+L000181,2025-06-02 22:32:07,United States,seo,
+L000182,2025-06-02 22:32:43,United States,facebook,C037
+L000183,2025-06-02 22:38:27,US,Google,C027
+L000184,2025-06-02 22:41:59,Canada,partner,
+L000185,2025-06-02 22:47:40,United States,google,C002
+L000186,2025-06-02 23:03:43,India,google,C021
+L000187,2025-06-02 23:07:13,India,ig,C057
+L000188,2025-06-02 23:12:18,United Kingdom,facebook,C047
+L000189,2025-06-02 23:26:52,India,facebook,C057
+L000190,2025-06-03 00:08:16,Australia,Organic,
+L000191,2025-06-03 00:16:57,Australia,direct,
+L000192,2025-06-03 00:25:46,US,organic,
+L000193,2025-06-03 00:36:14,United Kingdom,google ,C013
+L000194,2025-06-03 00:40:22,United States,direct,
+L000195,2025-06-03 00:42:56,United States,Google,C001
+L000196,2025-06-03 01:06:12,United States,seo,
+L000197,2025-06-03 01:07:50,United Kingdom,refer_a_friend,
+L000198,2025-06-03 01:34:18,United Kingdom,google,C012
+L000199,2025-06-03 01:39:24,Australia,facebook,C051
+L000200,2025-06-03 01:48:38,United States,affiliate,

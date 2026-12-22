@@ -1,0 +1,9 @@
+defect,rows_injected
+ad_spend: India search account reports in INR,3409
+ad_spend: Meta rows missing for 17 to 20 February 2026,100
+ad_spend: exact duplicate rows,167
+leads: campaign ID missing,689
+leads: exact duplicate rows,627
+leads: internal test leads,120
+orders: amount stored as text with a dollar sign,471
+orders: exact duplicate rows,92
