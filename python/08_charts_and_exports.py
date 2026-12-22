@@ -1,0 +1,25 @@
+"""
+08_charts_and_exports.py
+Static charts for the README and report, and processed tables for BI tools. Run last:  python python/08_charts_and_exports.py
+"""
+from pathlib import Path
+import pandas as pd
+from chart_style import *
+from db import query
+ROOT = Path(__file__).resolve().parents[1]; QR, IMG, PRO = ROOT / "analysis/query_results", ROOT / "analysis/charts", ROOT / "data/processed"; PRO.mkdir(exist_ok=True); rd = lambda f: pd.read_csv(QR / f)
+m = rd("py02_marginal_returns.csv").sort_values("return_on_the_next_dollar", ascending=False); fig, ax = figure("Most Paid Social budgets lose money on the next dollar", "180-day value brought back by one more dollar of ad spend, with 95% interval. Average return in grey.", h=6.2); clean(ax, "x"); fig.subplots_adjust(left=.25); y = range(len(m)); pt = m[m.value_to_cac < 4]
+ax.barh(list(y), m.return_on_the_next_dollar, height=.5, color=[BLUE if v >= 1 else ORANGE for v in m.return_on_the_next_dollar]); ax.errorbar(m.return_on_the_next_dollar, list(y), xerr=[m.return_on_the_next_dollar - m.next_dollar_low, m.next_dollar_high - m.return_on_the_next_dollar], fmt="none", ecolor=INK, elinewidth=1.1, capsize=2.5)
+for i, a in enumerate(m.itertuples()):
+    if a.value_to_cac < 4: ax.plot([a.value_to_cac] * 2, [i - .33, i + .33], color="#8a93a0", lw=3)
+    ax.text(4.02, i, f"${a.return_on_the_next_dollar:.2f}", va="center", fontweight="bold")
+ax.axvline(1, color=RED, lw=1.4, ls=(0, (5, 3))); ax.text(1.02, -.95, "break-even", color=RED, fontsize=10, va="center"); ax.set_ylim(len(m) - .4, -1.4); ax.set_yticks(list(y), [f"{a.channel}, {a.country}" for a in m.itertuples()], color=INK); ax.set_xlim(0, 4.4); ax.set_xticks([0, 1, 2, 3], ["$0", "$1", "$2", "$3"]); save(fig, IMG / "return_on_the_next_dollar.png")
+e = rd("q07_extra_customer_cost.csv"); e = e[e.cost_per_extra_customer_usd.notna() & (e.channel_group != "Referral")]; fig, ax = figure("The extra US Paid Social customer cost $293 and is worth $188", "Cost of each extra customer, July to September 2026 against the same months of 2025", h=3.9); fig.subplots_adjust(left=.27); hbar(ax, list(e.channel_group), list(e.cost_per_extra_customer_usd), [f"${a.cost_per_extra_customer_usd:,.0f}   (+{a.extra_customers} customers for ${a.extra_cost_usd / 1000:,.1f}K)" for a in e.itertuples()], [ORANGE if "US" in c else GREY if "All" in c else BLUE for c in e.channel_group]); ax.set_xlim(0, 480); ax.set_xticks([0, 100, 200, 300], ["$0", "$100", "$200", "$300"]); save(fig, IMG / "cost_of_an_extra_customer.png")
+t = rd("q14_social_themes.csv"); fig, ax = figure("A trap: the campaign with the cheapest leads has the most expensive customers", "Paid Social by theme, 12 January to September 2026", h=3.7, ncols=2); fig.subplots_adjust(left=.12, wspace=.45, right=.95)
+for a, c, f, ti in ((ax[0], "cost_per_lead_usd", "${:.2f}", "Cost per lead"), (ax[1], "cac_usd", "${:.0f}", "Cost per customer")): hbar(a, list(t.theme), list(t[c]), [f.format(v) for v in t[c]], [ORANGE if x == "Broad" else BLUE for x in t.theme]); a.set_title(ti, loc="left", fontsize=12, fontweight="bold"); a.set_xlim(0, t[c].max() * 1.2); a.set_xticks([])
+save(fig, IMG / "cheap_leads_trap.png")
+a = rd("q09_attribution_models.csv"); a = a[a.channel != "Email"]; fig, ax = figure("The last click gives brand search five times the credit of the first click", "Customers by channel, July 2025 to September 2026", h=4.0); clean(ax); x = range(len(a))
+for dx, c, col, n in ((-.18, "first_click", BLUE, "First click"), (.18, "last_click", ORANGE, "Last click")): ax.bar([i + dx for i in x], a[c], width=.32, color=col, label=n); [ax.text(i + dx, v + 25, f"{v:,.0f}", ha="center", fontsize=9.5) for i, v in zip(x, a[c])]
+ax.set_xticks(list(x), a.channel, color=INK); ax.set_yticks([0, 500, 1000, 1500, 2000], ["0", "500", "1,000", "1,500", "2,000"]); ax.set_ylim(0, 2100); ax.legend(frameon=False, ncol=2, loc="upper right"); save(fig, IMG / "first_and_last_click.png")
+k = dict(index=False, compression={"method": "gzip", "mtime": 0}); c = query("SELECT customer_id, country, market, channel, campaign_id, lead_at::date AS lead_date, first_order_at::date AS first_order_date, quarter, orders, first_order_usd, revenue_to_date, full_180_days::int AS full_180_days, revenue_180d, round(contribution_180d, 2) AS contribution_180d FROM mart.customers ORDER BY 1"); c.to_csv(PRO / "customers.csv.gz", **k)
+query("SELECT m.month, m.quarter, m.channel, m.country, round(m.ad_spend_usd, 2) AS ad_spend_usd, round(m.other_cost_usd, 2) AS other_cost_usd, m.leads, m.customers, round(v.contribution_180d, 2) AS value_180d_usd FROM mart.monthly m JOIN mart.value_180d v ON v.channel = m.channel AND v.market = CASE WHEN m.country = 'India' THEN 'India' ELSE 'Other markets' END ORDER BY 1, 3, 4").to_csv(PRO / "monthly_channel_country.csv", index=False)
+query("SELECT s.day, c.campaign_id, c.campaign_name, c.channel, c.country, c.theme, s.impressions, s.clicks, round(s.spend_usd, 2) AS spend_usd, s.platform_conversions, s.source FROM core.spend s JOIN core.campaigns c USING (campaign_id) ORDER BY 1, 2").to_csv(PRO / "ad_spend_daily.csv.gz", **k); print("customers", len(c))
